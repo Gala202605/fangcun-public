@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "buildCommand": "npm run build:vercel",
+  "devCommand": "npm run dev:vercel",
+  "installCommand": "npm ci",
+  "crons": [
+    { "path": "/api/internal/generation/tick", "schedule": "* * * * *" },
+    { "path": "/api/internal/payments/reconcile", "schedule": "*/5 * * * *" },
+    { "path": "/api/internal/generation/cleanup", "schedule": "*/5 * * * *" }
+  ]
+}

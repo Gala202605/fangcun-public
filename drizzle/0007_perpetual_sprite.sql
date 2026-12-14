@@ -1,0 +1,1 @@
+ALTER TABLE `project_designs` ADD `requirements` text DEFAULT '{}' NOT NULL;

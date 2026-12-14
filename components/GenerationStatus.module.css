@@ -1,0 +1,10 @@
+.card { margin: 18px 0; padding: 20px; border: 1px solid #c8d9d3; border-radius: 14px; background: #f1f8f4; }
+.heading { display: flex; justify-content: space-between; gap: 16px; color: #315f50; }
+.track { display: block; height: 4px; margin: 14px 0; overflow: hidden; border-radius: 999px; background: #d4ded7; }
+.track i { display: block; height: 100%; background: #315f50; }
+.card dl { display: flex; flex-wrap: wrap; gap: 14px 36px; margin: 0; }
+.card dl div { min-width: 0; }
+.card dt { color: var(--muted); font-size: 12px; margin-bottom: 5px; }
+.card dd { margin: 0; overflow-wrap: anywhere; }
+.card p { margin: 16px 0 0; font-size: 13px; line-height: 1.7; color: #50675c; max-width: 75ch; }
+.reconnecting { border-color: #d8c89d; background: #fff9e9; }

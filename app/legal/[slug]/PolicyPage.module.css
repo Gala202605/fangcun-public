@@ -1,0 +1,19 @@
+.documents { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 22px; }
+.documents a { display:flex; align-items:center; min-height:44px; padding:10px 14px; border:1px solid var(--line); border-radius:10px; background:#fff; color:var(--ink); text-decoration:none; font-size:14px; line-height:1.5; }
+.documents a[aria-current=page] { border-color:#315f50; background:#e8eee6; color:#254b3e; font-weight:650; }
+.tools { display:flex; flex-wrap:wrap; align-items:flex-start; gap:12px; margin-bottom:14px; }
+.contents { flex:1 1 300px; max-width:760px; border:1px solid var(--line); border-radius:10px; background:#fff; }
+.contents summary { min-height:44px; padding:12px 16px; cursor:pointer; font-size:14px; }
+.contents ol { margin:0; padding:0 18px 14px 38px; list-style:decimal; }
+.contents a { display:block; min-height:44px; padding:9px 0; color:#315f50; text-underline-offset:3px; line-height:1.6; }
+.helpLink { display:inline-flex; align-items:center; min-height:46px; padding:10px 16px; color:#315f50; font-size:14px; text-decoration:underline; text-underline-offset:4px; }
+.section,.help { scroll-margin-top:24px; }
+.help { display:grid; gap:14px; max-width:760px; margin:32px 0 0; padding:24px; border:1px solid #cbd8cc; border-radius:14px; background:#f1f5ee; }
+.help h2,.help p { margin:0; }
+.help p { line-height:1.8; color:#454f46; }
+.help ol { margin:0; padding-left:22px; list-style:decimal; line-height:1.8; color:#454f46; }
+.help li+li { margin-top:10px; }
+.help a { justify-self:start; display:inline-flex; align-items:center; min-height:44px; padding:10px 16px; border:1px solid #315f50; border-radius:9px; background:#315f50; color:#fff; text-decoration:none; }
+.help small { max-width:65ch; line-height:1.7; color:#536054; font-size:13px; }
+.documents a:focus-visible,.contents :is(summary,a):focus-visible,.helpLink:focus-visible,.help:focus-visible,.help a:focus-visible,.section:focus-visible { outline:2px solid #315f50; outline-offset:4px; }
+@media(max-width:620px){.documents a{flex:1 1 42%;font-size:13px;}.help{padding:18px;}.helpLink{padding-left:0;}.section,.help{scroll-margin-top:12px;}}

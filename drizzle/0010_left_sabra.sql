@@ -1,0 +1,1 @@
+ALTER TABLE `assets` ADD `preview_r2_key` text;

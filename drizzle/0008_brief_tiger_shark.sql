@@ -1,0 +1,1 @@
+ALTER TABLE `project_designs` ADD `geometry` text DEFAULT '{}' NOT NULL;

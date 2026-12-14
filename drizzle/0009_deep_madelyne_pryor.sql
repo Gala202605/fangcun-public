@@ -1,0 +1,1 @@
+ALTER TABLE `project_designs` ADD `structure_lock` text DEFAULT '{}' NOT NULL;

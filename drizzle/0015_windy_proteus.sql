@@ -1,0 +1,1 @@
+ALTER TABLE `upload_batches` ADD `purpose` text DEFAULT 'floorplan' NOT NULL;

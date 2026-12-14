@@ -1,0 +1,14 @@
+.availability { display: grid; gap: 12px; }
+.availability p { margin: 0; }
+.retry { justify-self: start; min-height: 44px; padding: 9px 14px; border: 1px solid #315f50; border-radius: 8px; background: #fff; color: #254b3e; font: inherit; font-weight: 600; cursor: pointer; text-align: left; }
+.retry:hover { background: #e4ece3; }
+.retry:focus-visible { outline: 2px solid #315f50; outline-offset: 3px; }
+.retry:disabled { opacity: .6; cursor: wait; }
+.consent { display: grid; gap: 12px; padding: clamp(16px, 3vw, 24px); margin: 24px 0; border: 1px solid #cbd8cc; border-radius: 14px; background: #f4f7f1; color: #254b3e; }
+.consent p { margin: 0; font-weight: 650; }
+.policies { display: flex; flex-wrap: wrap; gap: 10px 22px; }
+.policies a { padding: 6px 0; text-underline-offset: 4px; }
+.consent label { display: flex; align-items: flex-start; gap: 12px; padding: 9px 0; line-height: 1.6; cursor: pointer; }
+.consent input { flex: 0 0 20px; width: 20px; height: 20px; margin: 3px 0 0; accent-color: #315f50; }
+.consent input:focus-visible, .policies a:focus-visible { outline: 2px solid #315f50; outline-offset: 4px; }
+.consent small { font-size: 13px; line-height: 1.65; color: #4b6054; }
